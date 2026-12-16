@@ -1,10 +1,10 @@
 ## Hi, I am Aaryan!
 
-## Currently
+### Currently
 
 I am a Research Associate at SELC Labs, DAU, Gandhinagar. I work on knowledge graphs for knowledge discovery, GraphRAG, working & building cool OpenCV projects.
 
-# Projects & Building
+### Projects & Building
 
 1. Knowledge graph for nuclear fusion
 2. End-to-end LLM inference system integrating vLLM and SGLang
